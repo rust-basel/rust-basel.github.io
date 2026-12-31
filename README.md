@@ -56,7 +56,7 @@ To use the theme, you need some software pre-installed:
 - [Node](https://nodejs.org/en/download), an open-source, cross-platform JavaScript runtime environment.
   Node is optional and only needed if you want to change the CSS in `css/main.css`.
 
-- [Zola](https://github.com/getzola/zola/releases), a fast static site generator.
+- [Zola](https://github.com/getzola/zola/releases), a fast static site generator. If you use [mise](https://mise.jdx.dev/), run `mise install` in the repository root to install the pinned version.
 
 - an editor or integrated development environment of your choice —
   I use [JetBrains IDEA](https://www.jetbrains.com/idea/download),
